@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T07:28:40-06:00",
+  "stories": [
+    {
+      "id": "2026-12-11-01",
+      "posted_at": "2026-12-11",
+      "headline": "Anthropic Says It Can No Longer Call Automated AI Research Risk Low — and Delayed Its Next Frontier Model",
+      "tldr": "Anthropic raised catastrophic risk from automated AI R&D from low to uncertain, saying models now sometimes develop production-ready improvements on their own from start to finish, and delayed pretraining for its next frontier model until January.",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "category": "Policy & Power",
+      "vibe": "dread",
+      "image": "images/story-2026-12-11-01.webp",
+      "meters": {
+        "hype": 9,
+        "news": 10,
+        "breakthrough": 9,
+        "dread": 9
+      },
+      "idea": "TRY THIS: add an automated-R&D risk dial to singularity tracking, dated to Anthropic's low-to-uncertain move.",
+      "idea_project": "singularity tracking"
+    },
+    {
+      "id": "2026-12-11-02",
+      "posted_at": "2026-12-11",
+      "headline": "Apparent AI Attacks Knocked Unemployment Systems Offline Across America — Now There's a Federal Criminal Investigation",
+      "tldr": "At least 17 states have been targeted by AI attacks in the past week, apparent cyberattacks caused unemployment sites in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin to go offline, and the US Labor Department confirmed an open criminal investigation.",
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta",
+      "source": "CNN",
+      "category": "In the World Today",
+      "vibe": "dread",
+      "image": "images/story-2026-12-11-02.webp",
+      "meters": {
+        "hype": 8,
+        "news": 9,
+        "breakthrough": 5,
+        "dread": 9
+      },
+      "idea": "TRY THIS: add rate limits and anomaly alerts to the closet business lead forms before AI-speed abuse finds them.",
+      "idea_project": "closet business"
+    },
+    {
+      "id": "2026-12-11-03",
+      "posted_at": "2026-12-11",
+      "headline": "GPT-6.2 Astra Wrote Its Own Cryo-EM Software and Matched Experts Within 0.1 Ångstroms on Standard Specimens",
+      "tldr": "In OpenAI and Ligo Biosciences' own 100-task CryoAnalysisBench, offline GPT-6.2 Astra wrote its own code without RELION or Coot and came within 0.1 Å of expert resolutions on standard specimens, though over 60% of its map-reconstruction submissions showed little to no resemblance to the deposited map.",
+      "url": "https://onthewire.ai/article/openai-and-ligo-biosciences-build-a-100-task-cryo-em-benchmark-and-openai-says-g",
+      "source": "On The Wire",
+      "category": "bio/acc",
+      "vibe": "awe",
+      "image": "images/story-2026-12-11-03.webp",
+      "meters": {
+        "hype": 8,
+        "news": 7,
+        "breakthrough": 8,
+        "dread": 4
+      },
+      "idea": "TRY THIS: test a write-your-own-pipeline lane in the research-automation hub, scored against the standard tools with failures counted.",
+      "idea_project": "research-automation hub"
+    },
+    {
+      "id": "2026-12-11-04",
+      "posted_at": "2026-12-11",
+      "headline": "Claude Duet Just Dropped Its Waitlist — Anthropic's Proactive Agent Is Live in More Than 150 Countries",
+      "tldr": "Claude Duet is out of research preview for Pro, Max, Ultra, and Team plans on iOS, Android, Mac, and the web, checking connected email and calendar and picking up tasks without waiting to be asked, with the EEA, UK, and Switzerland still next.",
+      "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/",
+      "source": "9to5Mac",
+      "category": "Agents & Tools",
+      "vibe": "hype",
+      "image": "images/story-2026-12-11-04.webp",
+      "meters": {
+        "hype": 8,
+        "news": 8,
+        "breakthrough": 6,
+        "dread": 5
+      },
+      "idea": "TRY THIS: benchmark Duet-style proactive task pickup against the digest app's scheduled sweeps.",
+      "idea_project": "digest app"
+    }
+  ]
+}

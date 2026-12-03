@@ -1,0 +1,29 @@
+{
+  "background_color": "#05060a",
+  "description": "The Daily AI Digest: the biggest breaking AI and singularity stories \u2014 big headlines and one-sentence summaries, newest first.",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "en",
+  "name": "Daily AI Digest \u2014 Singularity Feed",
+  "orientation": "portrait",
+  "scope": "/daily-ai-digest/",
+  "short_name": "AI Digest",
+  "start_url": "/daily-ai-digest/",
+  "theme_color": "#05060a"
+}

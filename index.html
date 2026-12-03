@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#05060a" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="AI Digest" />
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png" />
+<title>Daily AI Digest — Singularity Feed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Sora:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#05060a;--panel:#0b0e18;--panel2:#101527;--line:#1d2540;--txt:#e8ecf7;--mut:#8b94ad;--cyan:#22d3ee;--mag:#f472b6;--lime:#a3e635;--red:#fb7185;--amber:#fbbf24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'Sora',system-ui,sans-serif;line-height:1.5;padding-bottom:64px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(600px 300px at 20% -5%,rgba(34,211,238,.12),transparent 60%),radial-gradient(600px 300px at 85% 0%,rgba(244,114,182,.10),transparent 60%)}
+header{max-width:860px;margin:0 auto;padding:28px 18px 8px;position:relative}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.25em;color:var(--cyan);text-transform:uppercase}
+h1{font-family:'Orbitron',sans-serif;font-size:clamp(30px,7vw,52px);line-height:1.05;font-weight:900;margin:8px 0 6px;background:linear-gradient(90deg,#fff,#22d3ee 55%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:14px}
+.sub b{color:var(--txt)}
+.controls{max-width:860px;margin:14px auto 0;padding:0 18px;position:sticky;top:0;z-index:5;background:rgba(5,6,10,.92);backdrop-filter:blur(8px);padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sorts{display:flex;gap:8px;margin-bottom:10px}
+.sorts button{flex:1;font-family:'Orbitron',sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;padding:10px 4px;border:1px solid var(--line);background:var(--panel);color:var(--mut);border-radius:9px;cursor:pointer}
+.sorts button.on{background:var(--cyan);border-color:var(--cyan);color:#04121a}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chips button{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.04em;padding:7px 10px;border:1px solid var(--line);background:transparent;color:var(--mut);border-radius:20px;cursor:pointer}
+.chips button.on{border-color:var(--mag);color:var(--mag);background:rgba(244,114,182,.08)}
+.chips select{font-family:'JetBrains Mono',monospace;font-size:11px;padding:7px 8px;border:1px solid var(--line);background:var(--panel);color:var(--txt);border-radius:20px;margin-left:auto}
+.count{max-width:860px;margin:12px auto 0;padding:0 18px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mut)}
+main{max-width:860px;margin:0 auto;padding:12px 18px 0;position:relative}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:18px}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.card-body{padding:16px 16px 14px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mut);margin-bottom:8px}
+.tag{padding:2px 8px;border-radius:4px;font-weight:700;letter-spacing:.06em}
+.tag.breaking{background:#7f1d2e;color:#fecdd3}
+.tag.vibe-hype{background:rgba(244,114,182,.16);color:var(--mag)}
+.tag.vibe-awe{background:rgba(163,230,53,.14);color:var(--lime)}
+.tag.vibe-dread{background:rgba(251,113,133,.16);color:var(--red)}
+.card h2{font-family:'Orbitron',sans-serif;font-size:19px;line-height:1.25;font-weight:700;margin-bottom:8px}
+.tldr{color:#c6cddd;font-size:14.5px;margin-bottom:12px}
+.meters{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-bottom:12px}
+.meter{display:flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:10.5px}
+.meter .lbl{width:86px;color:var(--mut);letter-spacing:.05em}
+.meter .bar{flex:1;height:6px;background:#1a2138;border-radius:3px;overflow:hidden}
+.meter .fill{height:100%;border-radius:3px}
+.meter .num{width:20px;text-align:right;color:var(--txt);font-weight:700}
+.fill.hype{background:var(--mag)}.fill.news{background:var(--cyan)}.fill.breakthrough{background:var(--lime)}.fill.dread{background:var(--red)}
+.idea{border:1px dashed #2c3a5e;border-radius:10px;padding:10px 12px;margin-bottom:12px;background:rgba(34,211,238,.05)}
+.idea .idea-lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.14em;color:var(--cyan);margin-bottom:4px}
+.idea .idea-lbl span{color:var(--amber)}
+.idea p{font-size:13.5px;color:#dbe2f2}
+.read{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--cyan);text-decoration:none;border:1px solid rgba(34,211,238,.4);padding:8px 14px;border-radius:8px}
+.read:hover{background:rgba(34,211,238,.12)}
+.empty{color:var(--mut);text-align:center;padding:40px 0;font-size:14px}
+footer{max-width:860px;margin:28px auto 0;padding:0 18px;color:var(--mut);font-size:12px;font-family:'JetBrains Mono',monospace}
+.err{max-width:860px;margin:20px auto;padding:0 18px;color:var(--red)}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Singularity feed · Updated around the clock</div>
+  <h1>DAILY AI DIGEST</h1>
+  <div class="sub" id="sub">The biggest breaking AI and singularity stories — big headlines, one-sentence TLDRs, newest first.</div>
+</header>
+<div class="controls">
+  <div class="sorts" id="sorts">
+    <button data-sort="hot" class="on">HOT</button>
+    <button data-sort="trending">TRENDING</button>
+    <button data-sort="rising">RISING</button>
+  </div>
+  <div class="chips" id="chips">
+    <button data-filter="all" class="on">ALL</button>
+    <button data-filter="hype">HIGH HYPE</button>
+    <button data-filter="breakthrough">BIG BREAKTHROUGH</button>
+    <button data-filter="dread">HIGH DREAD</button>
+    <button data-filter="news">MAJOR NEWS</button>
+    <select id="cat" aria-label="Category"><option value="all">All categories</option></select>
+  </div>
+</div>
+<div class="count" id="count"></div>
+<main id="feed"></main>
+<footer>Stories refresh every 2 hours, 7 AM–10 PM CT. Meters are the digest's own read on each story — hype, news weight, breakthrough, dread — scored 0–10. Ideas are suggestions tied to the projects in progress, not promises. No memes, no shitposts.</footer>
+<script>
+const FILTERS = {all:()=>true, hype:s=>s.meters.hype>=7, breakthrough:s=>s.meters.breakthrough>=7, dread:s=>s.meters.dread>=7, news:s=>s.meters.news>=7};
+const sum = s => s.meters.hype+s.meters.news+s.meters.breakthrough+s.meters.dread;
+let order = new Map();
+const idx = s => order.get(s.id);
+const SORTS = {
+  hot:(a,b)=>(sum(b)-sum(a))||idx(b)-idx(a),
+  trending:(a,b)=>((b.meters.breakthrough+b.meters.hype)-(a.meters.breakthrough+a.meters.hype))||idx(b)-idx(a),
+  rising:(a,b)=>idx(a)-idx(b)
+};
+let stories = [], sort = 'hot', filter = 'all', cat = 'all';
+const esc = x => String(x).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function fmtUpdated(iso){
+  const dt = new Date(iso || '');
+  if (isNaN(dt)) return iso || '';
+  return dt.toLocaleString(undefined, {month:'short', day:'numeric', hour:'numeric', minute:'2-digit', timeZoneName:'short'});
+}
+function meterRow(label, key, val){
+  return `<div class="meter"><span class="lbl">${label}</span><span class="bar"><span class="fill ${key}" style="display:block;width:${val*10}%"></span></span><span class="num">${val}</span></div>`;
+}
+function card(s){
+  const m = s.meters;
+  return `<article class="card">
+    ${s.image?`<img src="${esc(s.image)}" alt="" loading="lazy" />`:''}
+    <div class="card-body">
+      <div class="meta"><span class="tag breaking">BREAKING</span><span class="tag vibe-${esc(s.vibe||'hype')}">${esc((s.vibe||'HYPE').toUpperCase())}</span><span>${esc(s.category||'')}</span><span>·</span><span>via ${esc(s.source||'')}</span><span>·</span><span>${esc(s.posted_at||'')}</span></div>
+      <h2>${esc(s.headline)}</h2>
+      <p class="tldr">${esc(s.tldr)}</p>
+      <div class="meters">${meterRow('HYPE', 'hype', m.hype)}${meterRow('NEWS', 'news', m.news)}${meterRow('BREAKTHROUGH', 'breakthrough', m.breakthrough)}${meterRow('DREAD', 'dread', m.dread)}</div>
+      ${s.idea?`<div class="idea"><div class="idea-lbl">TRY THIS ${s.idea_project?`· <span>${esc(s.idea_project.toUpperCase())}</span>`:''}</div><p>${esc(s.idea)}</p></div>`:''}
+      <a class="read" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Read the source ↗</a>
+    </div>
+  </article>`;
+}
+function render(){
+  const list = stories.filter(FILTERS[filter]).filter(s=>cat==='all'||s.category===cat).sort(SORTS[sort]);
+  document.getElementById('count').textContent = list.length + ' stor' + (list.length===1?'y':'ies') + ' · sorted by ' + sort.toUpperCase() + (filter!=='all'?' · '+filter.toUpperCase():'') + (cat!=='all'?' · '+cat:'');
+  document.getElementById('feed').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">Nothing matches that filter right now.</div>';
+}
+document.getElementById('sorts').addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  sort = b.dataset.sort;
+  document.querySelectorAll('#sorts button').forEach(x=>x.classList.toggle('on', x===b));
+  render();
+});
+document.getElementById('chips').addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  filter = b.dataset.filter;
+  document.querySelectorAll('#chips button').forEach(x=>x.classList.toggle('on', x===b));
+  render();
+});
+document.getElementById('cat').addEventListener('change', e=>{ cat = e.target.value; render(); });
+fetch('stories.json', {cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('stories.json '+r.status); return r.json(); }).then(d=>{
+  stories = d.stories || [];
+  stories.forEach((s,i)=>order.set(s.id, i));
+  document.getElementById('sub').innerHTML = 'The biggest breaking AI and singularity stories — <b>'+stories.length+' stories</b> · updated '+esc(fmtUpdated(d.updated_at));
+  const cats = [...new Set(stories.map(s=>s.category).filter(Boolean))].sort();
+  const sel = document.getElementById('cat');
+  cats.forEach(c=>{ const o=document.createElement('option'); o.value=c; o.textContent=c; sel.appendChild(o); });
+  render();
+}).catch(err=>{
+  document.getElementById('feed').innerHTML = '<div class="err">Could not load the stories feed. Check your connection and reopen the app.</div>';
+});
+</script>
+</body>
+</html>
