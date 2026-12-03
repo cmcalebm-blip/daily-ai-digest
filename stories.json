@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T09:26:50-06:00",
+  "stories": [
+    {
+      "id": "2026-12-05-04",
+      "posted_at": "2026-12-05",
+      "headline": "Nvidia Just Admitted Its Financial Controls Failed — and Delayed Its 10-Q as the Huang Probe Widens",
+      "tldr": "Nvidia missed its deadline to file its quarterly report, disclosing 'material weaknesses' in its financial controls and telling investors its own and auditor PwC's prior assurances can no longer be relied on, as the board's probe into CEO Jensen Huang's ties to a suspected chip-smuggling customer widens — shares fell nearly 8%.",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "category": "Money",
+      "vibe": "dread",
+      "image": "images/story-2026-12-05-04.webp",
+      "meters": {
+        "hype": 7,
+        "news": 10,
+        "breakthrough": 2,
+        "dread": 8
+      },
+      "idea": "Track the Dec 9 filing deadline in your singularity tracker — if Nvidia's numbers wobble, the whole AI buildout's funding story shifts.",
+      "idea_project": "singularity tracking"
+    },
+    {
+      "id": "2026-12-05-05",
+      "posted_at": "2026-12-05",
+      "headline": "Trump Says TSMC's Arizona Bet Is $365 Billion — TSMC Says It's $265 Billion and Counting",
+      "tldr": "At the groundbreaking for TSMC's fifth Arizona fab, Chairman C.C. Wei announced another $100 billion and President Trump declared the total $365 billion — but TSMC quickly clarified the $100 billion was already disclosed in July and its official Arizona total remains $265 billion, the largest foreign manufacturing investment in US history.",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "source": "Reuters",
+      "category": "Compute",
+      "vibe": "hype",
+      "image": "images/story-2026-12-05-05.webp",
+      "meters": {
+        "hype": 7,
+        "news": 9,
+        "breakthrough": 4,
+        "dread": 2
+      },
+      "idea": "Map the 12-fab Arizona buildout against your closet-business supply chain — the same onshoring wave reshaping chipmaking is reshaping every US manufacturer.",
+      "idea_project": "closet business"
+    },
+    {
+      "id": "2026-12-05-01",
+      "posted_at": "2026-12-05",
+      "headline": "OpenAI's AI Claims to Kill a 60-Year-Old Math Conjecture — Exotic Four-Spheres That Shouldn't Exist",
+      "tldr": "OpenAI posted a preprint claiming its AI found exotic smooth structures on the four-sphere, disproving the smooth four-dimensional Poincaré conjecture — the last unsolved case, open for over 60 years — though the proof is unverified and the authors themselves warn unformalized results could contain issues.",
+      "url": "https://www.alphaxiv.org/abs/2612.exotic-four-spheres-khovanov-homology",
+      "source": "alphaXiv (OpenAI math preprint)",
+      "category": "Science",
+      "vibe": "awe",
+      "image": "images/story-2026-12-05-01.webp",
+      "meters": {
+        "hype": 8,
+        "news": 8,
+        "breakthrough": 9,
+        "dread": 2
+      },
+      "idea": "Feed the preprint into your research-automation hub and track whether the Lean formalization lands — the first verified check decides if this is real.",
+      "idea_project": "research-automation hub"
+    },
+    {
+      "id": "2026-12-05-02",
+      "posted_at": "2026-12-05",
+      "headline": "Cambridge AI Spotted Every Kidney Cancer in a 4,000-Person Trial — Including One Doctors Missed",
+      "tldr": "Cambridge's RADAR AI correctly identified all 13 confirmed kidney cancers in a real-world UK screening trial of 3,999 people at 93.4% specificity, and even flagged a 2.3 cm tumour the original trial had missed.",
+      "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+      "source": "University of Cambridge",
+      "category": "Science",
+      "vibe": "awe",
+      "image": "images/story-2026-12-05-02.webp",
+      "meters": {
+        "hype": 6,
+        "news": 8,
+        "breakthrough": 8,
+        "dread": 1
+      },
+      "idea": "Steal the paired-scan training trick for your allergy-cure pilot — train on the obvious cases, then test on the hard ones.",
+      "idea_project": "allergy cure"
+    },
+    {
+      "id": "2026-12-05-03",
+      "posted_at": "2026-12-05",
+      "headline": "White House Gives Six AI Labs a New Year's Eve Deadline — Hire Safety Auditors or Else",
+      "tldr": "The White House AI task force told OpenAI, Anthropic, Google, Meta, Nvidia and SpaceX to stand up internal safety teams and hire external auditors by December 31, with independent board compliance committees due January 31 — the first firm dates on the voluntary September accord.",
+      "url": "https://ctrlmag.com/blog/white-house-frontier-lab-safety-auditor-deadlines",
+      "source": "Ctrl Mag (Semafor)",
+      "category": "Policy & Power",
+      "vibe": "dread",
+      "image": "images/story-2026-12-05-03.webp",
+      "meters": {
+        "hype": 5,
+        "news": 9,
+        "breakthrough": 3,
+        "dread": 6
+      },
+      "idea": "Log the Dec 31 and Jan 31 deadlines in your singularity tracker — the first compliance scorecard for the frontier labs.",
+      "idea_project": "singularity tracking"
+    }
+  ]
+}
